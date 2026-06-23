@@ -1,0 +1,23 @@
+# Lineup screenshots / media — keep these out of the repo
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.bmp
+*.mp4
+*.mov
+cs2_lineups/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
+
+# Logs / temp
+*.log
+node_modules/

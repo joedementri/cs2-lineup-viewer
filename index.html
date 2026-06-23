@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CS2 Lineups</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">CS2</span>
+      <span class="brand-text">Lineups</span>
+    </div>
+
+    <div class="folder-control">
+      <label class="btn btn-primary" for="folderInput">
+        <span id="folderBtnText">Choose lineups folder</span>
+      </label>
+      <!-- webkitdirectory works in Firefox: lets us read the whole folder tree -->
+      <input id="folderInput" type="file" webkitdirectory directory multiple hidden />
+      <span id="folderStatus" class="folder-status">No folder selected</span>
+    </div>
+  </header>
+
+  <main class="layout">
+    <!-- Sidebar: map list -->
+    <aside class="sidebar">
+      <div class="sidebar-section-title">Maps</div>
+      <div id="mapList" class="map-list">
+        <p class="empty-hint">Select your <code>cs2_lineups</code> folder to begin.</p>
+      </div>
+    </aside>
+
+    <!-- Content: filters + lineup list -->
+    <section class="content">
+      <div id="filters" class="filters hidden">
+        <div class="filter-group" data-filter="side">
+          <span class="filter-label">Side</span>
+          <div class="chips" id="sideChips"></div>
+        </div>
+        <div class="filter-group" data-filter="util">
+          <span class="filter-label">Utility</span>
+          <div class="chips" id="utilChips"></div>
+        </div>
+        <div class="filter-group" data-filter="site">
+          <span class="filter-label">Site</span>
+          <div class="chips" id="siteChips"></div>
+        </div>
+        <div class="filter-group search-group">
+          <input id="searchInput" class="search-input" type="text" placeholder="Search lineups..." />
+        </div>
+      </div>
+
+      <div id="lineupList" class="lineup-list">
+        <div class="placeholder">
+          <div class="placeholder-icon">🎯</div>
+          <p>Pick a folder, then choose a map to see its lineups.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Fullscreen image viewer for the second monitor -->
+  <div id="lightbox" class="lightbox hidden">
+    <div class="lightbox-bar">
+      <span id="lightboxTitle" class="lightbox-title"></span>
+      <button id="lightboxClose" class="btn btn-ghost" title="Close (Esc)">✕</button>
+    </div>
+    <img id="lightboxImg" class="lightbox-img" alt="" />
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
