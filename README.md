@@ -4,6 +4,8 @@ A lightweight, local-only web app for quickly referencing your Counter-Strike 2 
 
 Pick a map, browse the lineups, and click one to expand its screenshot. Built for keeping on a second monitor while you play.
 
+## https://joedementri.github.io/cs2-lineup-viewer/
+
 ## Features
 
 - **Auto-discovery** — reads your screenshot folder and builds the list automatically. Add new lineups and they show up next time you open the folder; no editing required.
